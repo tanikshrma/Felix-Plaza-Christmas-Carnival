@@ -396,7 +396,7 @@ export default function RegistrationSection() {
                       <div className="flex items-center justify-between gap-2">
                         <span className="text-[#5B2E1E]">Carnival Dates</span>
                         <span className="font-semibold text-[#2E100C]">
-                          24–25 Dec 2026 · 12 PM – 10 PM
+                          24–27 Dec 2026 · 12 PM – 10 PM
                         </span>
                       </div>
                       <div className="flex items-start justify-between gap-2 pt-1">
@@ -893,7 +893,7 @@ export default function RegistrationSection() {
                         </span>
                         <span className="inline-flex items-center gap-1 whitespace-nowrap">
                           <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#A50912] shrink-0" />
-                          <span>24 – 25 December 2026</span>
+                          <span>24 – 27 December 2026</span>
                         </span>
                       </div>
                       <button
@@ -965,7 +965,7 @@ export default function RegistrationSection() {
 
                   <div className="mt-1.5 flex flex-col items-center">
                     <p className="font-serif-festive text-[13px] sm:text-[14px] font-extrabold leading-snug tracking-[0.02em] text-[#FFF9EC] drop-shadow-[0_1px_5px_rgba(6,16,10,0.78)]">
-                      24–25 DECEMBER
+                      24–27 DECEMBER
                       <span className="block text-[#FBE2A4]">2026</span>
                     </p>
                     <span
@@ -973,7 +973,7 @@ export default function RegistrationSection() {
                       className="my-2 h-px w-8 bg-gradient-to-r from-transparent via-[#F0D59E]/70 to-transparent"
                     />
                     <p className="font-sans-body text-[11px] sm:text-xs font-medium tracking-[0.02em] text-[#FFF0D4] drop-shadow-[0_1px_3px_rgba(6,16,10,0.65)]">
-                      Thursday &amp; Friday
+                      Thursday – Sunday
                     </p>
                   </div>
                 </div>
@@ -1088,7 +1088,7 @@ export default function RegistrationSection() {
                     <p>
                       Your registration details are used exclusively to issue your
                       complimentary entry pass for the{' '}
-                      <strong>Felix Plaza Christmas Carnival (24–25 December 2026)</strong>{' '}
+                      <strong>Felix Plaza Christmas Carnival (24–27 December 2026)</strong>{' '}
                       and send essential event reminders via WhatsApp or email.
                     </p>
                     <p>

@@ -5,7 +5,7 @@ import { Sparkles, CheckCircle2 } from 'lucide-react';
 
 // Event window in IST (+05:30)
 const EVENT_START_MS = new Date('2026-12-24T12:00:00+05:30').getTime();
-const EVENT_END_MS = new Date('2026-12-25T22:00:00+05:30').getTime();
+const EVENT_END_MS = new Date('2026-12-27T22:00:00+05:30').getTime();
 
 type EventPhase = 'upcoming' | 'live' | 'completed';
 

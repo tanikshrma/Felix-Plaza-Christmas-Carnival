@@ -1,6 +1,6 @@
 # Felix Plaza Christmas Carnival 2026
 
-Official event landing page and complimentary entry pass registration portal for **Felix Plaza Christmas Carnival 2026** (24–25 December 2026, 12:00 PM – 10:00 PM IST, Sector 82A, Gurugram).
+Official event landing page and complimentary entry pass registration portal for **Felix Plaza Christmas Carnival 2026** (24–27 December 2026, 12:00 PM – 10:00 PM IST, Sector 82A, Gurugram).
 
 ## Technology Stack
 

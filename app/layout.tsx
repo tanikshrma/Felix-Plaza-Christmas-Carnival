@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   title:
     'Felix Plaza Christmas Carnival 2026 | Gurugram’s Favourite Christmas Shopping Spot',
   description:
-    'Reserve your complimentary entry pass for Felix Plaza Christmas Carnival on 24–25 December 2026, 12:00 PM – 10:00 PM IST at Sector 82A, Gurugram.',
+    'Reserve your complimentary entry pass for Felix Plaza Christmas Carnival on 24–27 December 2026, 12:00 PM – 10:00 PM IST at Sector 82A, Gurugram.',
   alternates: {
     canonical: '/',
   },
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Felix Plaza Christmas Carnival 2026 | Complimentary Entry Pass',
     description:
-      'Join us on 24–25 December 2026 (12:00 PM – 10:00 PM IST) at Felix Plaza, Sector 82A, Gurugram for festive shopping, food, fun rides, and family activities.',
+      'Join us on 24–27 December 2026 (12:00 PM – 10:00 PM IST) at Felix Plaza, Sector 82A, Gurugram for festive shopping, food, fun rides, and family activities.',
     url: '/',
     type: 'website',
     locale: 'en_IN',
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Felix Plaza Christmas Carnival 2026',
     description:
-      'Reserve your complimentary entry pass for 24–25 December 2026 (12:00 PM – 10:00 PM IST) at Felix Plaza, Sector 82A, Gurugram.',
+      'Reserve your complimentary entry pass for 24–27 December 2026 (12:00 PM – 10:00 PM IST) at Felix Plaza, Sector 82A, Gurugram.',
     images: ['/og-image.jpg'],
   },
   robots: {
@@ -76,7 +76,7 @@ const EVENT_JSON_LD = {
   description:
     'Gurugram’s favourite Christmas shopping spot featuring local stalls, festive treats, home decor, apparel, footwear, fun rides, and family activities.',
   startDate: '2026-12-24T12:00:00+05:30',
-  endDate: '2026-12-25T22:00:00+05:30',
+  endDate: '2026-12-27T22:00:00+05:30',
   eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
   eventStatus: 'https://schema.org/EventScheduled',
   isAccessibleForFree: true,

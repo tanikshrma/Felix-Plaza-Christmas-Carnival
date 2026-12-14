@@ -26,7 +26,7 @@ export default function DestinationFooter() {
               <p className="flex flex-nowrap items-center justify-center gap-1.5 sm:gap-2 font-sans-body text-[clamp(10px,3.1vw,14px)] font-semibold text-[#FFF2D9]/95 whitespace-nowrap drop-shadow-[0_2px_6px_rgba(32,2,4,0.85)]">
                 <span className="inline-flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
                   <Calendar className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#F3D89B] shrink-0" />
-                  <span>24–25 December 2026</span>
+                  <span>24–27 December 2026</span>
                 </span>
                 <span aria-hidden="true" className="text-[#D8B36A]">
                   |
