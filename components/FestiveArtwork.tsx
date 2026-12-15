@@ -54,6 +54,21 @@ export function GoldFlourish({
   );
 }
 
+export function SectionBridge() {
+  return (
+    <div
+      aria-hidden="true"
+      className="relative z-20 mx-auto flex max-w-[1140px] items-center justify-center gap-3 sm:gap-4 px-4 sm:px-6 py-2 sm:py-3 select-none"
+    >
+      <span className="h-px flex-1 bg-gradient-to-r from-transparent via-[#D8B36A]/45 to-[#D8B36A]/75" />
+      <GoldFlourish className="w-10 sm:w-14 h-auto opacity-85" />
+      <EmbroideredSnowflake className="w-4 h-4 sm:w-5 sm:h-5 opacity-90" />
+      <GoldFlourish flip className="w-10 sm:w-14 h-auto opacity-85" />
+      <span className="h-px flex-1 bg-gradient-to-l from-transparent via-[#D8B36A]/45 to-[#D8B36A]/75" />
+    </div>
+  );
+}
+
 export function NordicTopBorder() {
   return (
     <div

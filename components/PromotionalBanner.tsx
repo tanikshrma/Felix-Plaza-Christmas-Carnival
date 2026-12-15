@@ -25,7 +25,7 @@ export default function PromotionalBanner() {
   return (
     <section
       aria-labelledby="promo-banner-heading"
-      className="relative z-20 mx-auto max-w-[1140px] px-4 sm:px-6 pt-4 pb-8 sm:pb-12"
+      className="relative z-20 mx-auto max-w-[1140px] px-4 sm:px-6 py-6 sm:py-8"
     >
       <motion.div
         initial={{ opacity: 0, y: 18 }}

@@ -144,7 +144,7 @@ export default function FestiveFindsCarousel() {
   return (
     <section
       aria-labelledby="festive-finds-heading"
-      className="relative z-20 mx-auto max-w-[1060px] px-4 sm:px-6 py-10 sm:py-14"
+      className="relative z-20 mx-auto max-w-[1140px] px-4 sm:px-6 py-6 sm:py-8"
     >
       {/* Section Header */}
       <motion.div

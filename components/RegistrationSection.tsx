@@ -301,7 +301,7 @@ export default function RegistrationSection() {
     <section
       id="register"
       aria-labelledby="reserve-heading"
-      className="relative z-20 mx-auto max-w-[1140px] px-4 sm:px-6 pt-10 sm:pt-14 md:pt-16 pb-12 sm:pb-16"
+      className="relative z-20 mx-auto max-w-[1140px] px-4 sm:px-6 pt-6 sm:pt-8 pb-8 sm:pb-10"
     >
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-6 items-stretch">
         {/* LEFT COLUMN: REGISTRATION FORM CARD */}

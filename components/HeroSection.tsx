@@ -19,7 +19,7 @@ export default function HeroSection() {
   return (
     <section
       aria-label="Felix Plaza Christmas Carnival Hero"
-      className="relative flex h-[100svh] min-h-[630px] sm:min-h-[680px] w-full flex-col items-center justify-center overflow-hidden pt-14 pb-16 sm:pt-12 sm:pb-14 md:py-10"
+      className="relative flex min-h-[min(100svh,820px)] w-full flex-col items-center justify-center overflow-x-clip pt-14 pb-12 sm:pt-16 sm:pb-14 md:pt-16 md:pb-16"
     >
       {/* Embroidered Top Fair Isle Nordic Border */}
       <NordicTopBorder />
@@ -34,9 +34,9 @@ export default function HeroSection() {
         className="pointer-events-none absolute bottom-0 left-0 z-10 w-[40%] sm:w-[42%] md:w-[38%] lg:w-[36%] max-w-[540px] select-none"
         style={{
           maskImage:
-            'linear-gradient(to bottom, black 0%, black 74%, rgba(0,0,0,0.45) 88%, transparent 100%)',
+            'linear-gradient(to bottom, black 0%, black 68%, rgba(0,0,0,0.4) 86%, transparent 100%)',
           WebkitMaskImage:
-            'linear-gradient(to bottom, black 0%, black 74%, rgba(0,0,0,0.45) 88%, transparent 100%)',
+            'linear-gradient(to bottom, black 0%, black 68%, rgba(0,0,0,0.4) 86%, transparent 100%)',
         }}
       >
         <Image
@@ -54,9 +54,9 @@ export default function HeroSection() {
         className="pointer-events-none absolute bottom-0 right-0 z-10 w-[42%] sm:w-[43%] md:w-[39%] lg:w-[37%] max-w-[560px] select-none"
         style={{
           maskImage:
-            'linear-gradient(to bottom, black 0%, black 74%, rgba(0,0,0,0.45) 88%, transparent 100%)',
+            'linear-gradient(to bottom, black 0%, black 68%, rgba(0,0,0,0.4) 86%, transparent 100%)',
           WebkitMaskImage:
-            'linear-gradient(to bottom, black 0%, black 74%, rgba(0,0,0,0.45) 88%, transparent 100%)',
+            'linear-gradient(to bottom, black 0%, black 68%, rgba(0,0,0,0.4) 86%, transparent 100%)',
         }}
       >
         <Image

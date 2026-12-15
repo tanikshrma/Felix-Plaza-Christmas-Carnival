@@ -7,7 +7,7 @@ export default function DestinationFooter() {
   return (
     <footer className="relative z-20 w-full overflow-hidden">
       {/* Centered Festive Destination Section */}
-      <div className="relative w-full pt-6 pb-8 sm:pt-8 sm:pb-10 md:pt-10 md:pb-12">
+      <div className="relative w-full pt-4 pb-6 sm:pt-6 sm:pb-8">
         <div className="relative z-20 mx-auto max-w-xl px-4 sm:px-6 text-center">
           <div className="mx-auto flex flex-col items-center px-4 py-2 sm:px-6">
             <p className="font-sans-body text-[11px] sm:text-xs font-extrabold tracking-[0.22em] text-[#F3D89B] uppercase drop-shadow-[0_2px_6px_rgba(32,2,4,0.85)]">
@@ -52,7 +52,7 @@ export default function DestinationFooter() {
       </div>
 
       {/* Subtle Golden Hairline Divider */}
-      <div className="relative z-20 mx-auto max-w-[1060px] px-6">
+      <div className="relative z-20 mx-auto max-w-[1140px] px-4 sm:px-6">
         <div
           aria-hidden="true"
           className="h-px w-full bg-gradient-to-r from-transparent via-[#D8B36A]/40 to-transparent"
