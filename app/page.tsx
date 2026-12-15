@@ -3,7 +3,7 @@ import RegistrationSection from '@/components/RegistrationSection';
 import FestiveFindsCarousel from '@/components/FestiveFindsCarousel';
 import PromotionalBanner from '@/components/PromotionalBanner';
 import DestinationFooter from '@/components/DestinationFooter';
-import { SectionBridge, SnowfallOverlay } from '@/components/FestiveArtwork';
+import { SnowfallOverlay } from '@/components/FestiveArtwork';
 import crimsonKnitTexture from '@/src/assets/images/Deep Crimson Knitted Texture.png';
 
 export default function HomePage() {
@@ -33,14 +33,10 @@ export default function HomePage() {
       <SnowfallOverlay />
       <main className="relative z-10">
         <HeroSection />
-        <SectionBridge />
         <RegistrationSection />
-        <SectionBridge />
         <FestiveFindsCarousel />
-        <SectionBridge />
         <PromotionalBanner />
       </main>
-      <SectionBridge />
       <DestinationFooter />
     </div>
   );
